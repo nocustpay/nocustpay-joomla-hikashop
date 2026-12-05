@@ -1,0 +1,17 @@
+{
+    "name": "nocustpay/nocustpay-for-hikashop",
+    "description": "Accept crypto payments in Joomla HikaShop through NoCustPay.",
+    "type": "joomla-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.1",
+        "nocustpay/nocustpay-php": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {"NoCustPayHikashop\\": "src/"}
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}
